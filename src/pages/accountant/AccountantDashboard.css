@@ -1,0 +1,15 @@
+/* Accountant specific styles */
+.info-card-icon.blue {
+    background: rgba(59, 130, 246, 0.15);
+    color: #3b82f6;
+}
+
+.info-card-icon.purple {
+    background: rgba(139, 92, 246, 0.15);
+    color: #8b5cf6;
+}
+
+.info-card-icon.green {
+    background: rgba(16, 185, 129, 0.15);
+    color: #10b981;
+}

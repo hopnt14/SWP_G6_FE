@@ -1,0 +1,158 @@
+/* ==============================
+   SHARED DASHBOARD LAYOUT
+   ============================== */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #0a0a0c;
+    font-family: 'Inter', sans-serif;
+}
+
+.dashboard-main {
+    flex: 1;
+    margin-left: 280px;
+    padding: 3rem;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 2.5rem;
+}
+
+.dashboard-header-left h1 {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #f8fafc;
+    margin: 0 0 4px;
+    letter-spacing: -0.02em;
+}
+
+.dashboard-header-left p {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.dashboard-date-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #16161a;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    color: #94a3b8;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.dashboard-date-chip .material-icons-round {
+    font-size: 1rem !important;
+    color: #64748b;
+}
+
+/* Info Cards (Commonly used in dashboards) */
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.info-card {
+    background: #16161a;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: border-color 0.2s;
+}
+
+.info-card:hover {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.info-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.info-card-icon .material-icons-round {
+    font-size: 1.375rem !important;
+}
+
+.info-card-icon.blue {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.info-card-icon.blue .material-icons-round {
+    color: #3b82f6;
+}
+
+.info-card-icon.purple {
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.info-card-icon.purple .material-icons-round {
+    color: #8b5cf6;
+}
+
+.info-card-icon.green {
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.info-card-icon.green .material-icons-round {
+    color: #10b981;
+}
+
+.info-card-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.info-card-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+/* Common Responsive Rules */
+@media (max-width: 1024px) {
+    .dashboard-main {
+        margin-left: 72px;
+        padding: 2rem;
+    }
+
+    .info-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        margin-left: 0;
+        padding: 1.25rem;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+}

@@ -1,0 +1,26 @@
+.hr-dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+.hr-content {
+    flex: 1;
+    padding: 24px;
+    background: #0a0a0f;
+    overflow-y: auto;
+}
+
+.hr-header {
+    margin-bottom: 24px;
+}
+
+.hr-header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.hr-header p {
+    color: #8b8d9b;
+    margin-top: 4px;
+}
