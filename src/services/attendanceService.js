@@ -1,5 +1,5 @@
 // Attendance Service - Gọi API Backend
-const API_URL = ''
+const API_URL = 'https://localhost:5001'
 
 export const attendanceService = {
     // Lấy token từ localStorage
@@ -19,8 +19,14 @@ export const attendanceService = {
         })
 
         if (!response.ok) {
-            const error = await response.json()
-            throw new Error(error.message || 'Chấm công thất bại')
+            let errorMessage = 'Chấm công thất bại'
+            try {
+                const error = await response.json()
+                errorMessage = error.message || errorMessage
+            } catch (e) {
+                errorMessage = `${errorMessage} (HTTP ${response.status})`
+            }
+            throw new Error(errorMessage)
         }
 
         return await response.json()
@@ -34,8 +40,14 @@ export const attendanceService = {
         })
 
         if (!response.ok) {
-            const error = await response.json()
-            throw new Error(error.message || 'Không thể lấy thông tin chấm công')
+            let errorMessage = 'Không thể lấy thông tin chấm công'
+            try {
+                const error = await response.json()
+                errorMessage = error.message || errorMessage
+            } catch (e) {
+                errorMessage = `${errorMessage} (HTTP ${response.status})`
+            }
+            throw new Error(errorMessage)
         }
 
         return await response.json()

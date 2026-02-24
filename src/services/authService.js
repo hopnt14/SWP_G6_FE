@@ -1,5 +1,5 @@
 // Sử dụng proxy nên không cần full URL
-const API_URL = ''
+const API_URL = 'https://localhost:5001'
 
 export const authService = {
     async login(email, password) {

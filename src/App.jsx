@@ -5,6 +5,7 @@ import ForgotPasswordPage from './pages/public/ForgotPasswordPage'
 import HRDashboard from './pages/hr/HRDashboard'
 import ManagerDashboard from './pages/manager/ManagerDashboard'
 import EmployeeDashboard from './pages/employee/EmployeeDashboard'
+import EmployeeSalary from './pages/employee/EmployeeSalary'
 import AccountantDashboard from './pages/accountant/AccountantDashboard'
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
 
         {/* Employee Routes */}
         <Route path="/employee/dashboard" element={<EmployeeDashboard />} />
+        <Route path="/employee/salary" element={<EmployeeSalary />} />
 
         {/* Accountant Routes */}
         <Route path="/accountant/dashboard" element={<AccountantDashboard />} />
