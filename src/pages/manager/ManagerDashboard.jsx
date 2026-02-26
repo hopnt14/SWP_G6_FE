@@ -10,7 +10,7 @@ function ManagerDashboard() {
         { path: '/manager/tasks', label: 'Công việc', materialIcon: 'assignment' },
         { path: '/manager/schedule', label: 'Lịch làm việc', materialIcon: 'calendar_today' },
         { path: '/manager/approvals', label: 'Phê duyệt', materialIcon: 'verified_user' },
-        { path: '/manager/performance', label: 'Đánh giá hiệu suất', materialIcon: 'bar_chart' },
+        { path: '/manager/kpi', label: 'Đánh giá KPI', materialIcon: 'bar_chart' },
         { path: '/manager/reports', label: 'Báo cáo', materialIcon: 'description' },
         { path: '/manager/settings', label: 'Cài đặt', materialIcon: 'settings' },
     ]

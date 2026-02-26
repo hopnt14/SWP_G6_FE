@@ -1,0 +1,130 @@
+.attendance-gate {
+  min-height: 100vh;
+  background: #0a0a0c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.attendance-gate-container {
+  max-width: 700px;
+  width: 100%;
+}
+
+.attendance-gate-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.gate-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+}
+
+.gate-icon .material-icons-round {
+  font-size: 48px;
+  color: white;
+}
+
+.attendance-gate-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin: 0 0 0.75rem 0;
+  letter-spacing: -0.02em;
+}
+
+.attendance-gate-header p {
+  font-size: 1rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.attendance-gate-card {
+  margin-bottom: 2rem;
+}
+
+.gate-footer {
+  text-align: center;
+}
+
+.gate-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 12px;
+}
+
+.gate-info .material-icons-round {
+  font-size: 20px;
+  color: #60a5fa;
+}
+
+.gate-info p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+/* Loading State */
+.attendance-gate-loading {
+  min-height: 100vh;
+  background: #0a0a0c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.loading-spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.attendance-gate-loading p {
+  font-size: 1rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .attendance-gate {
+    padding: 1.5rem;
+  }
+
+  .attendance-gate-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .gate-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .gate-icon .material-icons-round {
+    font-size: 36px;
+  }
+}

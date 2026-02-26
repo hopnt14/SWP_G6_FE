@@ -41,6 +41,8 @@ function AttendanceCard() {
                 setCheckInTime(new Date(result.checkTime))
                 setIsCheckedIn(true)
                 setCheckOutTime(null)
+                // Emit event for attendance gate to listen
+                window.dispatchEvent(new Event('attendanceUpdated'))
             } else {
                 setCheckOutTime(new Date(result.checkTime))
                 setIsCheckedIn(false)
